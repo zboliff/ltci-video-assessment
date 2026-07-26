@@ -1,0 +1,27 @@
+actions:
+  - qp20
+  - qp28
+  - qp40
+  - qp48
+  - temporal
+  - spatial
+  - joint
+
+global_controller:
+  width: 96
+  transformer_layers: 2
+  attention_heads: 4
+  dropout: 0.1
+
+local_allocator:
+  context_dim: 49
+  local_feature_dim: 8
+  width: 64
+
+allocation:
+  qp_keep: 20
+  qp_save: 48
+  global_budget_scale: 0.835
+  orthogonal_response_weight: 0.05
+  rate_epsilon: 1.0e-8
+
